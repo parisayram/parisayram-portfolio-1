@@ -128,13 +128,13 @@ footer{padding:3rem 0;color:var(--muted);text-align:center;position:relative;z-i
   <a class="brand" href="#top" aria-label="Parisayram K, home">P<b>K</b></a>
   <nav aria-label="Sections">
     <a href="#skills">Skills</a><a href="#resume">Resume</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
-    <a class="btn fill" href="#" data-print style="padding:.5rem 1.1rem">Resume</a>
+    <a class="btn fill" href="resume.pdf" download style="padding:.5rem 1.1rem">Resume</a>
   </nav>
 </div></header>
 
 <main id="top" class="wrap">
   <div class="print-head"><h1>Parisayram K</h1><p>Python &amp; Full-Stack Developer, Chennai</p>
-    <p>+91 63795 80448 | parisayramk@gmail.com | github.com/Parisayramk | linkedin.com/in/parisayram04</p></div>
+    <p>+91 63795 80448 | parisayramk@gmail.com | github.com/parisayram | linkedin.com/in/parisayram04</p></div>
 
   <div class="hero">
     <div>
@@ -143,7 +143,7 @@ footer{padding:3rem 0;color:var(--muted);text-align:center;position:relative;z-i
       <p class="type">I build <b id="typed"></b></p>
       <p class="lead">AI &amp; Data Science graduate with hands-on experience in Python, REST APIs, MySQL, the MERN stack and machine learning projects.</p>
       <div class="btns">
-        <a class="btn fill" href="#" data-print>Download resume</a>
+        <a class="btn fill" href="resume.pdf" download>Download resume</a>
         <a class="btn line" href="#projects">See my projects →</a>
       </div>
     </div>
@@ -198,7 +198,7 @@ footer{padding:3rem 0;color:var(--muted);text-align:center;position:relative;z-i
     <div class="contact-grid">
       <a class="c rv" href="tel:+916379580448"><small>Phone</small><strong>+91 63795 80448</strong></a>
       <a class="c rv" href="mailto:parisayramk@gmail.com" style="--d:1"><small>Email</small><strong>parisayramk@gmail.com</strong></a>
-      <a class="c rv" href="https://github.com/Parisayramk" target="_blank" rel="noopener" style="--d:2"><small>GitHub</small><strong>github.com/Parisayramk</strong></a>
+      <a class="c rv" href="https://github.com/parisayram" target="_blank" rel="noopener" style="--d:2"><small>GitHub</small><strong>github.com/parisayram</strong></a>
       <a class="c rv" href="https://www.linkedin.com/in/parisayram04" target="_blank" rel="noopener" style="--d:3"><small>LinkedIn</small><strong>linkedin.com/in/parisayram04</strong></a>
     </div>
   </section>
@@ -207,7 +207,7 @@ footer{padding:3rem 0;color:var(--muted);text-align:center;position:relative;z-i
 
 <script>
 (function(){
-var rm=matchMedia('(prefers-reduced-motion: reduce)').matches,GH='https://github.com/Parisayramk';
+var rm=matchMedia('(prefers-reduced-motion: reduce)').matches,GH='https://github.com/parisayram';
 var skills={"Languages":["Python","JavaScript","SQL"],
 "Frontend":["HTML5","CSS3","Tailwind CSS","React.js","JSX","Responsive design"],
 "Backend":["Node.js","Express.js","REST APIs","Flask","FastAPI","OOP"],
@@ -256,7 +256,6 @@ if(!rm&&matchMedia('(hover:hover)').matches)document.querySelectorAll('.card').f
   c.style.setProperty('--ry',((x-.5)*8)+'deg');c.style.setProperty('--rx',((.5-y)*8)+'deg');c.style.setProperty('--mx',(x*100)+'%');c.style.setProperty('--my',(y*100)+'%')});
  c.addEventListener('pointerleave',function(){c.style.setProperty('--rx','0deg');c.style.setProperty('--ry','0deg')})});
 
-document.querySelectorAll('[data-print]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();window.print()})});
 })();
 </script>
 </body>
